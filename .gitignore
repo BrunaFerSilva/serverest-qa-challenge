@@ -1,0 +1,9 @@
+node_modules/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+/test-results/
+/playwright-report/
+.env
+*.log
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "serverest-qa-challenge",
+  "version": "1.0.0",
+  "description": "Suíte de testes automatizados (API + E2E) para o ServeRest — QA 5X Technical Challenge",
+  "scripts": {
+    "test": "cypress run",
+    "test:api": "cypress run --spec \"cypress/api/**/*.cy.ts\"",
+    "test:e2e": "cypress run --spec \"cypress/e2e/**/*.cy.ts\"",
+    "test:open": "cypress open",
+    "test:api:open": "cypress open --e2e --config specPattern=cypress/api/**/*.cy.ts",
+    "test:e2e:open": "cypress open --e2e --config specPattern=cypress/e2e/**/*.cy.ts"
+  },
+  "keywords": ["cypress", "serverest", "qa", "e2e", "api-testing"],
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^14.3.0",
+    "typescript": "^5.8.3"
+  }
+}
